@@ -19,3 +19,13 @@ Kubeflow Pipelines의 컨테이너 빌더는 현재 Google Cloud Platform (GCP)�
 파이프 라인을 개발 한 후 Kubeflow Pipelines UI에서 업로드하고 공유 할 수 있습니다.
 
 파이프 라인 구성 요소 A와 패키지 사용자 코드의 독립적 인 세트이다 도커 이미지 수행하는 파이프 라인의 하나의 단계. 예를 들어 구성 요소는 데이터 전처리, 데이터 변환, 모델 학습 등을 담당 할 수 있습니다.
+
+# 파이프 라인의 예
+아래 스크린 샷과 코드 xgboost-training-cm.py는 CSV 형식의 구조화 된 데이터를 사용하여 XGBoost 모델을 생성하는 파이프 라인을 보여줍니다 . GitHub 에서 파이프 라인에 대한 소스 코드 및 기타 정보를 볼 수 있습니다 .
+
+## 파이프 라인의 런타임 실행 그래프
+아래 스크린 샷은 Kubeflow Pipelines UI에있는 예시 파이프 라인의 런타임 실행 그래프를 보여줍니다.
+![pipelines-xgboost-graph](https://www.kubeflow.org/docs/images/pipelines-xgboost-graph.png)
+
+## 파이프 라인을 나타내는 Python 코드
+다음은 xgboost-training-cm.py파이프 라인 을 정의하는 Python 코드에서 발췌 한 것 입니다. GitHub 에서 전체 코드를 볼 수 있습니다
